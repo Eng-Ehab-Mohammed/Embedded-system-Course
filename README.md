@@ -1,4 +1,4 @@
-# Embedded-system-Cousre
+# Embedded-system-Course
 
 C exercises from an embedded systems diploma, kept here as I work through the course.
 
